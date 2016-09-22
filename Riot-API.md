@@ -19,19 +19,19 @@ Useful for: To get the object ChampionDto of a particular champion.
 ### championmastery
 Call:  /championmastery/location/{platformId}/player/{playerId}/champion/{championId}  
 Description: Get a champion mastery by player id and champion id. Response code 204 means there were no masteries found for given player id or player id and champion id combination. (RPC)    
-Useful for:  
+Useful for:  To get the ChampionMasteryDTO object of the combination of the player id and champion id. 
 
 Call:  /championmastery/location/{platformId}/player/{playerId}/champions  
 Description:  Get all champion mastery entries sorted by number of champion points descending (RPC)  
-Useful for:  
+Useful for:  To get a list of the ChampionMasteryDTO objects of a player id.
 
 Call:  /championmastery/location/{platformId}/player/{playerId}/score  
 Description:  Get a player's total champion mastery score, which is sum of individual champion mastery levels (RPC)  
-Useful for:  
+Useful for:  To get the int value of a player's total champion mastery score. 
 
 Call:  /championmastery/location/{platformId}/player/{playerId}/topchampions  
 Description:  Get specified number of top champion mastery entries sorted by number of champion points descending (RPC)  
-Useful for:  
+Useful for:  To get a list of the ChampionMasteryDTO objects of a player id. 
 
 
 ### current-game-v1.0
