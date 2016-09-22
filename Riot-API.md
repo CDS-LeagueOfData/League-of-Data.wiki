@@ -35,9 +35,9 @@ Useful for:  To get a list of the ChampionMasteryDTO objects of a player id.
 
 
 ### current-game-v1.0
-Call:  
-Description:  
-Useful for:  
+Call:  /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}
+Description:  Get current game information for the given summoner ID. (REST)
+Useful for:  Get the CurrentGameInfo object for the given summoner ID. 
 
 ### featured-games-v1.0
 Call:  
