@@ -40,9 +40,9 @@ Description:  Get current game information for the given summoner ID. (REST)
 Useful for:  Get the CurrentGameInfo object for the given summoner ID. 
 
 ### featured-games-v1.0
-Call:  
-Description:  
-Useful for:  
+Call:  /observer-mode/rest/featured
+Description:  Get list of featured games. (REST)
+Useful for:  Get the FeaturedGames object. 
 
 ### game-v1.3
 Call:  
