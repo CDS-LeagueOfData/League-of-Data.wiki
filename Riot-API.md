@@ -8,9 +8,13 @@ For each call you can make, fill out the following:
 
 
 ### champion-v1.2
-Call:  
-Description:  
-Useful for:  
+Call:  /api/lol/{region}/v1.2/champion 
+Description:  Retrieve all champions
+Useful for:  To get a list of all the champion information in the form of the object ChampionDto.
+
+Call: /api/lol/{region}/v1.2/champion/{id}
+Description: Retrieve champion by ID
+Useful for: To get the object ChampionDto of a particular champion.
 
 ### championmastery
 Call:  
