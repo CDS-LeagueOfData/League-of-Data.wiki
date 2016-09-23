@@ -1,10 +1,10 @@
 ## Data
 > Value (# of people who agree this Value is important)  
 
-* Kills (1)
-* Deaths (2)
-* Assists (1)
-* Gold (1)
+* Kills (2)
+* Deaths (3)
+* Assists (2)
+* Gold (2)
 
 ## Multiple Linear Regression (Wilson)
 
