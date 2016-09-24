@@ -21,4 +21,7 @@ _y = XB+e_
   
 Where _y_ is the _vector_ of dependent variables, _X_ is the _matrix_ of dependent variables, in which each _row_ is the set of independent variables associated with the corresponding dependent variable on the _y_ vector. _B_ is the vector indicating the coefficient of each independent variables; it determines how important each independent variable is to the final rating. Finally, the _e_ vector is the called the _error term_. It measures the error in the model.
 
+### What do we need for variables?
+For this project, we need to determine the rating for each player, which is the _y_ value. In our _X_ vector, we will put in the "value" which people think are important when deciding a player's performance; then we will set up the _B_ vector by deciding how important each value in _x_ vector would be; _B_ vector should also be scaling the values in _X_ down to a reasonable size in order to use it to calculate the final result.  
+
 ## Generalized Linear Regression (Dilip)
