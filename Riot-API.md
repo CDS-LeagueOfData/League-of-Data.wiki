@@ -45,19 +45,59 @@ Description:  Get list of featured games. (REST)
 Useful for:  Get the FeaturedGames object. 
 
 ### game-v1.3
-Call:  
-Description:  
-Useful for:  
+Call: /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent
+Description: Get recent games by summonerID
+Useful for: Returns GameDto which contains RawStatsDto (assists, kills, gold, minionsKilled, deaths, damageDealt...)
 
 ### league-v2.5
-Call:  
-Description:  
-Useful for:  
+Call:
+Description: 
+Useful for:
 
 ### lol-static-data-v1.2
-Call:  
-Description:  
-Useful for:  
+Call: /api/lol/static-data/{region}/v1.2/champion
+Description: Retrieves champion list
+Useful for: Returns ChampionDto which has SpellDto (cooldown, effect, range) and StatsDto (attackDmg, speed, crit, mp
+
+Call:  /api/lol/static-data/{region}/v1.2/champion/{id}
+Description:  retrieves champion by id
+Useful for: returns ChampionDto with SpellDto + StatsDto
+
+Call:  /api/lol/static-data/{region}/v1.2/item
+Description:  retrieves item list
+Useful for: returns ItemDto which has BasicDataStatsDto (flatArmorMod, PercentLifeStealMod...)
+
+Call:  /api/lol/static-data/{region}/v1.2/item/{id}
+Description:  retrieves item by unique id
+Useful for: returns ItemDto with BasicDataStatsDto
+
+Call:  /api/lol/static-data/{region}/v1.2/map
+Description:  retrieves map data
+Useful for: returns MapDataDto (mapID, mapName)
+
+Call:  /api/lol/static-data/{region}/v1.2/mastery
+Description:  retrieves mastery list
+Useful for: returns MasteryDto (id, name, description)
+
+Call:  /api/lol/static-data/{region}/v1.2/mastery/{id}
+Description:  retrieves mastery item by its unique id
+Useful for: returns MasteryDto
+
+Call:   /api/lol/static-data/{region}/v1.2/rune
+Description:  retrieves rune list
+Useful for: returns RuneDto which has BasicDataStatsDto (flatArmorMod, flatCritDmg, percentSpellVamp...)
+
+Call:  /api/lol/static-data/{region}/v1.2/rune/{id}
+Description:  retrieves rune by its unique id
+Useful for: returns RuneDto with BasicDataStatsDto
+
+Call:  /api/lol/static-data/{region}/v1.2/summoner-spell
+Description:  retrieves summoner spell list
+Useful for: returns SummonerSpellDto (cooldown, cost, effect, range)
+
+Call:  /api/lol/static-data/{region}/v1.2/summoner-spell/{id}
+Description:  retrieves summoner spell by id
+Useful for: returns SummonerSpellDto 
 
 ### lol-status-v1.0
 Call:  
