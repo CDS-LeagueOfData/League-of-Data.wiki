@@ -14,7 +14,7 @@ Useful for:  To get a list of all the champion information in the form of the ob
 
 2. Call: /api/lol/{region}/v1.2/champion/{id}  
 Description: Retrieve champion by ID  
-Useful for: To get the object ChampionDto of a particular champion.  
+Useful for: To get the object ChampionDto of a particular champion. 
 
 ### championmastery
 1. Call:  /championmastery/location/{platformId}/player/{playerId}/champion/{championId}  
@@ -124,14 +124,14 @@ Description: get player stats summaries by summonerID
 Useful for:  returns PlayerStatsSummaryDto which has AggregatedStatsDto   
 
 ### summoner-v1.4
-Call:  
-Description:  
-Useful for:  
+Call:  /api/lol/{region}/v1.4/summoner/{summonerIds}
+Description:  get summoner objects by summoner id
+Useful for:  returns SummonerDto which is useful for storing certain players with their IDs.
 
 ### team-v2.4
-Call:  
-Description:  
-Useful for:  
+Call:  /api/lol/{region}/v2.4/team/by-summoner/{summonerIds}
+Description:  get team objects with ID of summoners who associated with the team.
+Useful for:  returns TeamDto object, which could be useful if we want to analyze players behavior as a team.
 
 ### tournament-provider-v1
 Call:  
