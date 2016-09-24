@@ -1,15 +1,15 @@
 ## Data
 > Value (# of people who agree this Value is important)  
 
-* Kills (3)
-* Deaths (4)
-* Assists (3)
-* Gold (3)
+* Kills (4)
+* Deaths (5)
+* Assists (2)
+* Gold (4)
 * minionsKilled (2)
-* totalDamageDealtToChampions (1)
-* wardPlaced (1)
-* wardKilled (1)
-* turretsKilled (1)
+* totalDamageDealtToChampions (2)
+* wardPlaced (2)
+* wardKilled (2)
+* lengthOfGame (1)
 
 ## Multiple Linear Regression (Wilson)
 ### What does it do?
