@@ -8,45 +8,45 @@ For each call you can make, fill out the following:
 
 
 ### champion-v1.2
-Call:  /api/lol/{region}/v1.2/champion   
+1. Call:  /api/lol/{region}/v1.2/champion   
 Description:  Retrieve all champions  
 Useful for:  To get a list of all the champion information in the form of the object ChampionDto.  
 
-Call: /api/lol/{region}/v1.2/champion/{id}  
+2. Call: /api/lol/{region}/v1.2/champion/{id}  
 Description: Retrieve champion by ID  
 Useful for: To get the object ChampionDto of a particular champion.  
 
 ### championmastery
-Call:  /championmastery/location/{platformId}/player/{playerId}/champion/{championId}  
+1. Call:  /championmastery/location/{platformId}/player/{playerId}/champion/{championId}  
 Description: Get a champion mastery by player id and champion id. Response code 204 means there were no masteries found for given player id or player id and champion id combination. (RPC)    
 Useful for:  To get the ChampionMasteryDTO object of the combination of the player id and champion id. 
 
-Call:  /championmastery/location/{platformId}/player/{playerId}/champions  
+2. Call:  /championmastery/location/{platformId}/player/{playerId}/champions  
 Description:  Get all champion mastery entries sorted by number of champion points descending (RPC)  
 Useful for:  To get a list of the ChampionMasteryDTO objects of a player id.
 
-Call:  /championmastery/location/{platformId}/player/{playerId}/score  
+3. Call:  /championmastery/location/{platformId}/player/{playerId}/score  
 Description:  Get a player's total champion mastery score, which is sum of individual champion mastery levels (RPC)  
 Useful for:  To get the int value of a player's total champion mastery score. 
 
-Call:  /championmastery/location/{platformId}/player/{playerId}/topchampions  
+4. Call:  /championmastery/location/{platformId}/player/{playerId}/topchampions  
 Description:  Get specified number of top champion mastery entries sorted by number of champion points descending (RPC)  
 Useful for:  To get a list of the ChampionMasteryDTO objects of a player id. 
 
 
 ### current-game-v1.0
-Call:  /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}
-Description:  Get current game information for the given summoner ID. (REST)
-Useful for:  Get the CurrentGameInfo object for the given summoner ID. 
+1. Call:  /observer-mode/rest/consumer/getSpectatorGameInfo/{platformId}/{summonerId}    
+Description:  Get current game information for the given summoner ID. (REST)   
+Useful for:  Get the CurrentGameInfo object for the given summoner ID.    
 
 ### featured-games-v1.0
-Call:  /observer-mode/rest/featured
-Description:  Get list of featured games. (REST)
-Useful for:  Get the FeaturedGames object. 
+1. Call:  /observer-mode/rest/featured    
+Description:  Get list of featured games. (REST)    
+Useful for:  Get the FeaturedGames object.    
 
 ### game-v1.3
-Call: /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent
-Description: Get recent games by summonerID
+1. Call: /api/lol/{region}/v1.3/game/by-summoner/{summonerId}/recent    
+Description: Get recent games by summonerID    
 Useful for: Returns GameDto which contains RawStatsDto (assists, kills, gold, minionsKilled, deaths, damageDealt...)
 
 ### league-v2.5
@@ -55,49 +55,49 @@ Description:
 Useful for:
 
 ### lol-static-data-v1.2
-Call: /api/lol/static-data/{region}/v1.2/champion
-Description: Retrieves champion list
-Useful for: Returns ChampionDto which has SpellDto (cooldown, effect, range) and StatsDto (attackDmg, speed, crit, mp
+1. Call: /api/lol/static-data/{region}/v1.2/champion   
+Description: retrieves champion list   
+Useful for: returns ChampionDto which has SpellDto (cooldown, effect, range) and StatsDto (attackDmg, speed, crit, mp
 
-Call:  /api/lol/static-data/{region}/v1.2/champion/{id}
-Description:  retrieves champion by id
-Useful for: returns ChampionDto with SpellDto + StatsDto
+2. Call:  /api/lol/static-data/{region}/v1.2/champion/{id}    
+Description:  retrieves champion by id  
+Useful for: returns ChampionDto with SpellDto + StatsDto  
 
-Call:  /api/lol/static-data/{region}/v1.2/item
-Description:  retrieves item list
-Useful for: returns ItemDto which has BasicDataStatsDto (flatArmorMod, PercentLifeStealMod...)
+3. Call:  /api/lol/static-data/{region}/v1.2/item   
+Description:  retrieves item list   
+Useful for: returns ItemDto which has BasicDataStatsDto (flatArmorMod, PercentLifeStealMod...)   
 
-Call:  /api/lol/static-data/{region}/v1.2/item/{id}
-Description:  retrieves item by unique id
-Useful for: returns ItemDto with BasicDataStatsDto
+4. Call:  /api/lol/static-data/{region}/v1.2/item/{id}    
+Description:  retrieves item by unique id   
+Useful for: returns ItemDto with BasicDataStatsDto        
 
-Call:  /api/lol/static-data/{region}/v1.2/map
-Description:  retrieves map data
-Useful for: returns MapDataDto (mapID, mapName)
+5. Call:  /api/lol/static-data/{region}/v1.2/map     
+Description:  retrieves map data        
+Useful for: returns MapDataDto (mapID, mapName)      
 
-Call:  /api/lol/static-data/{region}/v1.2/mastery
-Description:  retrieves mastery list
-Useful for: returns MasteryDto (id, name, description)
+6. Call:  /api/lol/static-data/{region}/v1.2/mastery      
+Description:  retrieves mastery list      
+Useful for: returns MasteryDto (id, name, description)       
 
-Call:  /api/lol/static-data/{region}/v1.2/mastery/{id}
-Description:  retrieves mastery item by its unique id
-Useful for: returns MasteryDto
+7. Call:  /api/lol/static-data/{region}/v1.2/mastery/{id}    
+Description:  retrieves mastery item by its unique id    
+Useful for: returns MasteryDto   
 
-Call:   /api/lol/static-data/{region}/v1.2/rune
-Description:  retrieves rune list
-Useful for: returns RuneDto which has BasicDataStatsDto (flatArmorMod, flatCritDmg, percentSpellVamp...)
+8. Call:   /api/lol/static-data/{region}/v1.2/rune   
+Description:  retrieves rune list   
+Useful for: returns RuneDto which has BasicDataStatsDto (flatArmorMod, flatCritDmg, percentSpellVamp...)  
 
-Call:  /api/lol/static-data/{region}/v1.2/rune/{id}
-Description:  retrieves rune by its unique id
-Useful for: returns RuneDto with BasicDataStatsDto
+9. Call:  /api/lol/static-data/{region}/v1.2/rune/{id}   
+Description:  retrieves rune by its unique id   
+Useful for: returns RuneDto with BasicDataStatsDto   
+ 
+10. Call:  /api/lol/static-data/{region}/v1.2/summoner-spell   
+Description:  retrieves summoner spell list   
+Useful for: returns SummonerSpellDto (cooldown, cost, effect, range)   
 
-Call:  /api/lol/static-data/{region}/v1.2/summoner-spell
-Description:  retrieves summoner spell list
-Useful for: returns SummonerSpellDto (cooldown, cost, effect, range)
-
-Call:  /api/lol/static-data/{region}/v1.2/summoner-spell/{id}
-Description:  retrieves summoner spell by id
-Useful for: returns SummonerSpellDto 
+11. Call:  /api/lol/static-data/{region}/v1.2/summoner-spell/{id}   
+Description:  retrieves summoner spell by id   
+Useful for: returns SummonerSpellDto    
 
 ### lol-status-v1.0
 Call:  
