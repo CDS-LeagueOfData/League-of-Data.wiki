@@ -50,9 +50,9 @@ Description: Get recent games by summonerID
 Useful for: Returns GameDto which contains RawStatsDto (assists, kills, gold, minionsKilled, deaths, damageDealt...)
 
 ### league-v2.5
-Call:   
-Description:    
-Useful for:    
+1. Call: /api/lol/{region}/v2.5/league/by-summoner/{summonerIds} 
+Description: Contains league information like queue type, tier...   
+Useful for: Returns a Mapping to a the list LeagueDto which contains division, losses, wins, playstyle(solo,squad,team)...     
 
 ### lol-static-data-v1.2
 1. Call: /api/lol/static-data/{region}/v1.2/champion   
@@ -144,10 +144,14 @@ Useful for:  returns the full list of masteries used by a summoner (sorted by pa
 Description:  returns summoner names associated with a specific ID
 Useful for:  If all you need is the summoner's name, this call is very specific
 
+5. Call: /api/lol/{region}/v1.4/summoner/{summonerIds}/runes
+Description:  returns RunePagesDto, a collection of runes pages associated with a summonerID
+Useful for:  getting the runes of a specific summonerID
+
 ### team-v2.4
-Call:
-Description:
-Useful For:
+Call: /api/lol/{region}/v2.4/team/by-summoner/{summonerIds}
+Description:  Contains createDate, assists, deaths, win, kills, averageGamesPlayed opposingTeamKills, opposingTeamName...
+Useful For:  returns mapping to list TeamDto. Finding a teams information through summonerIDs separated by commas.
 
 ### tournament-provider-v1
 Call:  
