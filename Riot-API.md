@@ -128,14 +128,26 @@ Description: get player stats summaries by summonerID
 Useful for:  returns PlayerStatsSummaryDto which has AggregatedStatsDto   
 
 ### summoner-v1.4
-Call:  /api/lol/{region}/v1.4/summoner/{summonerIds}
+1. Call:  /api/lol/{region}/v1.4/summoner/{summonerIds}
 Description:  get summoner objects by summoner id
 Useful for:  returns SummonerDto which is useful for storing certain players with their IDs.
 
+2. Call:  /api/lol/{region}/v1.4/summoner/by-name/{summonerNames}
+Description:  get summoner objects by summoner Name
+Useful for:  returns the summoner's ID, name, profile icon ID, last time the profile was updated, and level.
+
+3. Call:  /api/lol/{region}/v1.4/summoner/{summonerIds}/masteries
+Description:  retrieves mastery information of a specific summoner (by ID)
+Useful for:  returns the full list of masteries used by a summoner (sorted by page)
+
+4. Call:  /api/lol/{region}/v1.4/summoner/{summonerIds}/name
+Description:  returns summoner names associated with a specific ID
+Useful for:  If all you need is the summoner's name, this call is very specific
+
 ### team-v2.4
-Call:  /api/lol/{region}/v2.4/team/by-summoner/{summonerIds}
-Description:  get team objects with ID of summoners who associated with the team.
-Useful for:  returns TeamDto object, which could be useful if we want to analyze players behavior as a team.
+Call:
+Description:
+Useful For:
 
 ### tournament-provider-v1
 Call:  
