@@ -5,10 +5,11 @@
 * Deaths (4)
 * Assists (3)
 * Gold (3)
-* minionsKilled (1)
+* minionsKilled (2)
 * totalDamageDealtToChampions (1)
 * wardPlaced (1)
 * wardKilled (1)
+* turretsKilled (1)
 
 ## Multiple Linear Regression (Wilson)
 ### What does it do?
