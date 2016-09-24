@@ -50,9 +50,9 @@ Description: Get recent games by summonerID
 Useful for: Returns GameDto which contains RawStatsDto (assists, kills, gold, minionsKilled, deaths, damageDealt...)
 
 ### league-v2.5
-Call:
-Description: 
-Useful for:
+Call:   
+Description:    
+Useful for:    
 
 ### lol-static-data-v1.2
 1. Call: /api/lol/static-data/{region}/v1.2/champion   
@@ -105,19 +105,23 @@ Description:
 Useful for:  
 
 ### match-v2.2
-Call:  
-Description:  
-Useful for:  
+1. Call: /api/lol/{region}/v2.2/match/{matchId}    
+Description:  retrieve match by match ID    
+Useful for:  returns MatchDetail which has Participants (champId, masteries, runes) and Team (dragonKills, inhibitorKills, towerKills)   
 
 ### matchlist-v2.2
-Call:  
-Description:  
-Useful for:  
+1. Call:  /api/lol/{region}/v2.2/matchlist/by-summoner/{summonerId}   
+Description:  retrieve match list by summonerId    
+Useful for:  returns MatchReference (champ, lane, role)    
 
 ### stats-v1.3
-Call:  
-Description:  
-Useful for:  
+Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked       
+Description:  get ranked stats by summonerID    
+Useful for:  returns RankedStatsDto which has ChampionStatsDto/AggregatedStatsDto (averageAssists, aveKills, totalKills, killingSpree...)
+
+Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary   
+Description: get player stats summaries by summonerID    
+Useful for:  returns PlayerStatsSummaryDto which has AggregatedStatsDto   
 
 ### summoner-v1.4
 Call:  
