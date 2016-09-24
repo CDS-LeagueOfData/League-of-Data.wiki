@@ -100,9 +100,13 @@ Description:  retrieves summoner spell by id
 Useful for: returns SummonerSpellDto    
 
 ### lol-status-v1.0
-Call:  
-Description:  
-Useful for:  
+1. Call:/shards 
+Description: retrieves list of shards (of server regions) 
+Useful for:  getting server call tags of all regions (ex. na1)
+
+2. Call: shards/{shard} 
+Description: retrieves status of shard in parameter
+Useful for:  finding real time data about a specific server's uptime
 
 ### match-v2.2
 1. Call: /api/lol/{region}/v2.2/match/{matchId}    
