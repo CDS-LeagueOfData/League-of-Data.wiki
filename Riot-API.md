@@ -115,11 +115,11 @@ Description:  retrieve match list by summonerId
 Useful for:  returns MatchReference (champ, lane, role)    
 
 ### stats-v1.3
-Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked       
+1. Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/ranked       
 Description:  get ranked stats by summonerID    
 Useful for:  returns RankedStatsDto which has ChampionStatsDto/AggregatedStatsDto (averageAssists, aveKills, totalKills, killingSpree...)
 
-Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary   
+2. Call:  /api/lol/{region}/v1.3/stats/by-summoner/{summonerId}/summary   
 Description: get player stats summaries by summonerID    
 Useful for:  returns PlayerStatsSummaryDto which has AggregatedStatsDto   
 
