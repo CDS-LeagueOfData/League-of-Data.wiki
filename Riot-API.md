@@ -1,5 +1,31 @@
 # Riot API
 
+
+Useful calls:
+
+Regression:
+* Champion
+* Game
+* Lol-static-data
+* Match
+
+Clustering:
+* Champion
+* Lol-static-data
+
+Filtering:
+* Champion
+* Game
+* (league)
+* Lol-static-data
+* Match
+* (matchlist)
+* (stats)
+
+
+***
+
+
 For each call you can make, fill out the following:  
 > Call:  
 > Description:  
