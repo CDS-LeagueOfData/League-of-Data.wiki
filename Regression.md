@@ -10,6 +10,9 @@
 * wardPlaced (2)
 * wardKilled (2)
 * lengthOfGame (2)
+* turretKillParticipation (1)
+* dragonParticipation (1)
+* baronParticipation (1)
 
 ### "Complex" Variables  
 
