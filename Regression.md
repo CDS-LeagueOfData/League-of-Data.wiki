@@ -39,4 +39,9 @@ Where _y_ is the _vector_ of dependent variables, _X_ is the _matrix_ of depende
 ### What do we need for variables?
 For this project, we need to determine the rating for each player, which is the _y_ value. In our _X_ vector, we will put in the "value" which people think are important when deciding a player's performance; then we will set up the _B_ vector by deciding how important each value in _x_ vector would be; _B_ vector should also be scaling the values in _X_ down to a reasonable size in order to use it to calculate the final result.  
 
+### The Math
+We are trying to solve the equation ![](http://www.sciweavers.org/tex2img.php?eq=Ax%20%3D%20y%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0), which would be easy if A was a square matrix. However for us it isn't. So instead we look at ![](http://www.sciweavers.org/tex2img.php?eq=A%5ETA%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0), which _is_ a square matrix and invertable. Thus we have the following:
+
+![](http://www.sciweavers.org/tex2img.php?eq=%0AA%5ETAx%20%3D%20A%5ETy%20%5C%5C%0A%20%20%20%20%20%20%20x%20%3D%20%5BA%5ETA%5D%5E%7B-1%7DA%5ETy%0A%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+
 ## Generalized Linear Regression (Justin)
